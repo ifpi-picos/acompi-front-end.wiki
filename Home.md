@@ -1,6 +1,6 @@
 # Acompi-front-end
 
-##Funcionalidades
+## Funcionalidades
 
 ### Aluno
 IBL 1 |Como aluno, eu preciso me cadastrar para que o programa me identifique e me dê autorização para acessá-lo.
