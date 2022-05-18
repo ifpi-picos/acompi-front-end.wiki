@@ -3,6 +3,7 @@
 ## Funcionalidades
 
 ### Aluno
+
 * IBL 1 | Como aluno, eu preciso me cadastrar para que o programa me identifique e me dê autorização para acessá-lo.
 * IBL 2 | Como aluno, eu preciso preencher um formulário ao me cadastrar no sistema para que os professores possam me identificar.
 * IBL 3 | Como aluno, eu gostaria de receber um aviso quando eu preencher algum campo com informação inválida no acompi.
@@ -17,6 +18,7 @@
 * IBL 12 | Como aluno, eu preciso poder mudar minha senha através do meu email para que em caso de esquecê-la, poder continuar usando o sistema.
 
 ### Professor
+
 * IBL 13 | Como funcionário, eu preciso me cadastrar para que o programa me identifique e me dê autorização para acessá-lo.
 * IBL 14 | Como funcionário, eu preciso preencher um formulário ao me cadastrar no sistema para que os alunos possam me identificar.
 * IBL 15 | Como funcionário, eu gostaria de receber um aviso quando eu preencher algum campo com informação inválida no acompi.
@@ -34,12 +36,12 @@
 
 ### Administrador
 
+* IBL 29 | Como administrador, eu preciso me cadastrar para que o programa me identifique e me dê autorização para acessá-lo.
 * IBL 23 | Como administrador, eu preciso bloquear as contas de pessoas que não fazem mais parte do IFPI campus picos.
 * IBL 24 | Como administrador, eu preciso fazer um login para que o sistema me identifique. 
 * IBL 26 | Como administrador, eu preciso ver as turmas criadas pelos professores para que quando eles vierem pegar a chave eu confira se foi ele quem a reservou ou se ela já está reservada.
 * IBL 27 | Como administrador, eu quero acesso aos dados do acompi para que eu os possua caso a administração os peça.
 * IBL 28 | Como administrador, eu quero cancelar a turma dos professores para não prejudicar os alunos em casos que o professor não está no campus.
-* IBL 29 | Como administrador, eu preciso me cadastrar para que o programa me identifique e me dê autorização para acessá-lo.
 * IBL 30 | Como administrador, eu preciso poder mudar minha senha através do meu email para que em caso de esquecê-la, poder continuar usando o sistema.
 * IBL 31 | Como administrador, eu gostaria de manter meu perfil para que eu possa atualizar meus dados.
 * IBL 32 | Como administrador, eu quero filtrar os cartões de turma para que eu encontre com mais facilidade os que estou procurando.
