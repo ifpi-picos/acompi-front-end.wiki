@@ -14,6 +14,7 @@
 * IBL 10 | Como aluno, eu quero filtrar os cartões de turma para que eu encontre com mais facilidade os que melhor se adequam a minha rotina.
 * IBL 11 | Como aluno, eu quero receber notificações quando uma reserva for aceita ou recusada para me manter atualizado da minha situação.
 * IBL 33 | Como aluno, eu preciso preencher um formulário ao me cadastrar no sistema para que os professores possam me identificar.
+* IBL 37 | Como aluno, eu gostaria de receber um aviso quando eu preencher algum campo com informação inválida no acompi.
 
 ### Professor
 * IBL 12 | Como funcionário, eu preciso me cadastrar para que o programa me identifique e me dê autorização para acessá-lo.
@@ -29,6 +30,7 @@
 * IBL 22 | Como funcionário, eu quero receber notificações no meu email quando a turma estiver cheia para me manter atualizado facilmente.
 * IBL 14 | Como funcionário, eu preciso preencher um formulário ao me cadastrar no sistema para que os alunos possam me identificar.
 * IBL 35 | Como funcionário, eu preciso colocar um código ao me cadastrar para que o sistema verifique que eu possuo acesso ao email que coloquei.
+* IBL 38 | Como professor, eu gostaria de receber um aviso quando eu preencher algum campo com informação inválida no acompi.
 
 ### Administrador
 
@@ -42,6 +44,7 @@
 * IBL 31 | Como administrador, eu gostaria de manter meu perfil para que eu possa atualizar meus dados.
 * IBL 32 | Como administrador, eu quero filtrar os cartões de turma para que eu encontre com mais facilidade os que estou procurando.
 * IBL 36 | Como administrador, eu preciso colocar um código ao me cadastrar para que o sistema verifique que eu possuo acesso ao email que coloquei.
+* IBL 39 | Como administrador, eu gostaria de receber um aviso quando eu preencher algum campo com informação inválida no acompi.
 
 ### Prioridade
 
