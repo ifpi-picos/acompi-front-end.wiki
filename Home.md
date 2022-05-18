@@ -4,16 +4,16 @@
 
 ### Aluno
 * IBL 1 | Como aluno, eu preciso me cadastrar para que o programa me identifique e me dê autorização para acessá-lo.
-* IBL 2 | Como aluno, eu preciso fazer um login para que o sistema me identifique. 
-* IBL 3 | Como aluno, eu gostaria de preencher um formulário ao me cadastrar no sistema para que se possa estabelecer uma ordem de priorização.
-* IBL 4 | Como aluno, eu preciso aceitar e recusar os cartões de turma dos professores para que eu possa realizar minhas reservas.
+* IBL 2 | Como aluno, eu preciso fazer um login para que o sistema me identifique.
+* IBL 34 | Como aluno, eu preciso colocar um código ao me cadastrar para que o sistema verifique que eu possuo acesso ao email que coloquei. 
+* IBL 4 | Como aluno, eu preciso aceitar os cartões de turma dos professores para que eu possa realizar minhas reservas.
 * IBL 5 | Como aluno, eu gostaria de poder ver minhas reservas para que eu saiba dos meus compromissos.
 * IBL 6 | Como aluno, eu gostaria de poder cancelar minha reserva para não prejudicar outro aluno que precisa caso eu não use o computador.
-* IBL 7 | Como aluno, eu gostaria que o formulário fosse automaticamente preenchido com o que eu tenho no meu perfil para que eu tenha menos esforço em reservar um computador.
 * IBL 8 | Como aluno, eu gostaria de poder manter meu perfil para que eu possa atualizar meus dados.
 * IBL 9 | Como aluno, eu preciso poder mudar minha senha através do meu email para que em caso de esquecê-la, poder continuar usando o sistema.
 * IBL 10 | Como aluno, eu quero filtrar os cartões de turma para que eu encontre com mais facilidade os que melhor se adequam a minha rotina.
 * IBL 11 | Como aluno, eu quero receber notificações quando uma reserva for aceita ou recusada para me manter atualizado da minha situação.
+* IBL 33 | Como aluno, eu preciso preencher um formulário ao me cadastrar no sistema para que os professores possam me identificar.
 
 ### Professor
 * IBL 12 | Como funcionário, eu preciso me cadastrar para que o programa me identifique e me dê autorização para acessá-lo.
@@ -27,15 +27,21 @@
 * IBL 20 | Como funcionário, eu gostaria de manter meu perfil para que eu possa atualizar meus dados.
 * IBL 21 | Como funcionário, eu quero filtrar as reservas dos alunos para que eu tenha mais facilidade de visualizar as reservas.
 * IBL 22 | Como funcionário, eu quero receber notificações no meu email quando a turma estiver cheia para me manter atualizado facilmente.
+* IBL 14 | Como funcionário, eu preciso preencher um formulário ao me cadastrar no sistema para que os alunos possam me identificar.
+* IBL 35 | Como funcionário, eu preciso colocar um código ao me cadastrar para que o sistema verifique que eu possuo acesso ao email que coloquei.
 
 ### Administrador
 
-* IBL 23 | Como administrador, eu preciso excluir contas de pessoas que não fazem mais parte do IFPI campus picos.
+* IBL 23 | Como administrador, eu preciso bloquear as contas de pessoas que não fazem mais parte do IFPI campus picos.
 * IBL 24 | Como administrador, eu preciso fazer um login para que o sistema me identifique. 
-* IBL 25 | Como administrador, eu preciso deletar usuários que saíram do campus para que eles não possam utilizar um site que é apenas para quem faz parte do campus.
 * IBL 26 | Como administrador, eu preciso ver as turmas criadas pelos professores para que quando eles vierem pegar a chave eu confira se foi ele quem a reservou ou se ela já está reservada.
 * IBL 27 | Como administrador, eu quero acesso aos dados do acompi para que eu os possua caso a administração os peça.
 * IBL 28 | Como administrador, eu quero cancelar a turma dos professores para não prejudicar os alunos em casos que o professor não está no campus.
+* IBL 29 | Como administrador, eu preciso me cadastrar para que o programa me identifique e me dê autorização para acessá-lo.
+* IBL 30 | Como administrador, eu preciso poder mudar minha senha através do meu email para que em caso de esquecê-la, poder continuar usando o sistema.
+* IBL 31 | Como administrador, eu gostaria de manter meu perfil para que eu possa atualizar meus dados.
+* IBL 32 | Como administrador, eu quero filtrar os cartões de turma para que eu encontre com mais facilidade os que estou procurando.
+* IBL 36 | Como administrador, eu preciso colocar um código ao me cadastrar para que o sistema verifique que eu possuo acesso ao email que coloquei.
 
 ### Prioridade
 
