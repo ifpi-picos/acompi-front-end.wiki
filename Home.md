@@ -15,7 +15,7 @@
 * IBL 9 | Como aluno, eu quero filtrar os cartões de turma para que eu encontre com mais facilidade os que melhor se adequam a minha rotina.
 * IBL 10 | Como aluno, eu gostaria de poder ver e cancelar minhas reservas para que eu tenha controle dos meus compromissos.
 * IBL 11 | Como aluno, eu preciso poder manter meu perfil para que eu possa modificar meus dados.
-* IBL 12 | Como aluno, eu preciso de um menu para navegar no site.
+* IBL 12 | Como aluno, eu preciso de um menu para que eu possa navegar no site.
 
 ### Funcionário
 
@@ -33,7 +33,8 @@
 * IBL 24 | Como funcionário, eu quero receber notificações no meu email quando a turma estiver cheia para me manter atualizado facilmente.
 * IBL 25 | Como funcionário, eu preciso bloquear os laboratórios para caso eu precise dar aula não possam ser criadas turmas naquele horário.
 * IBL 26 | Como funcionário, eu gostaria de manter meu perfil para que eu possa atualizar meus dados.
-* IBL 27 | Como funcionário, eu preciso de um menu para navegar no site.
+* IBL 27 | Como funcionário, eu preciso de um menu para que eu possa navegar no site.
+
 
 ### Administrador
 
@@ -49,7 +50,7 @@
 * IBL 35 | Como administrador, eu preciso proibir ou liberar o uso de laboratórios para que se o laboratório estiver indisponível não possam criar turmas neles.
 * IBL 36 | Como administrador, eu quero acesso aos dados do acompi para que eu os possua caso a administração os peça.
 * IBL 37 | Como administrador, eu gostaria de manter meu perfil para que eu possa atualizar meus dados.
-* IBL 11 | Como administrador, eu preciso de um menu para navegar no site.
+* IBL 38 | Como administrador, eu preciso de um menu para que eu possa navegar no site.
 
 ### Prioridade
 
